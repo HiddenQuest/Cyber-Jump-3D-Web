@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111d30"/>
+      <stop offset="55%" stop-color="#1c324c"/>
+      <stop offset="100%" stop-color="#2c5170"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#5ec6e0"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f2338"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dusk Cyberpunk Backdrop -->
+  <rect width="512" height="512" rx="92" fill="url(#bg)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#5ec6e0" stroke-opacity="0.14" stroke-width="2">
+    <line x1="0" y1="128" x2="512" y2="128"/>
+    <line x1="0" y1="256" x2="512" y2="256"/>
+    <line x1="0" y1="384" x2="512" y2="384"/>
+    <line x1="128" y1="0" x2="128" y2="512"/>
+    <line x1="256" y1="0" x2="256" y2="512"/>
+    <line x1="384" y1="0" x2="384" y2="512"/>
+  </g>
+
+  <!-- Outer Chamfered Frame -->
+  <polygon points="84,48 428,48 464,84 464,428 428,464 84,464 48,428 48,84"
+           fill="none" stroke="url(#cyan)" stroke-width="10" stroke-opacity="0.72"/>
+
+  <!-- Corner Brackets -->
+  <path d="M96 76 H76 V96 M416 76 H436 V96 M436 416 V436 H416 M76 416 V436 H96"
+        fill="none" stroke="#f43f5e" stroke-width="8" stroke-linecap="square"/>
+
+  <!-- Isometric Floating Cyber Deck -->
+  <polygon points="256,304 396,356 256,408 116,356" fill="#102133" stroke="#5ec6e0" stroke-width="8"/>
+  <polygon points="256,326 350,360 256,394 162,360" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="4"/>
+  <polygon points="116,356 256,408 256,430 116,378" fill="#0b1626"/>
+  <polygon points="396,356 256,408 256,430 396,378" fill="#162b42"/>
+  <line x1="150" y1="382" x2="246" y2="417" stroke="url(#deck)" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Sleek White/Silver Runner Silhouette (Abstract Helmet + Visor + Jump Trail) -->
+  <path d="M188,288 L224,234 L256,262 L292,208" fill="none" stroke="#22d3ee" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.55"/>
+
+  <!-- Runner Head / Helmet -->
+  <circle cx="256" cy="176" r="56" fill="#f8fafc" stroke="#cbd5e1" stroke-width="6"/>
+  <!-- Swept Ear Fins -->
+  <polygon points="200,174 176,144 214,152" fill="#e2e8f0"/>
+  <polygon points="312,174 336,144 298,152" fill="#e2e8f0"/>
+  <!-- Dark Glass Visor -->
+  <path d="M210,170 Q256,154 302,170 Q300,198 256,204 Q212,198 210,170 Z" fill="#0f172a"/>
+  <!-- Glowing Visor Arc -->
+  <path d="M220,176 Q256,166 292,176" fill="none" stroke="url(#visor)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Torso / Core -->
+  <polygon points="256,232 298,252 280,296 232,296 214,252" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="4"/>
+  <polygon points="256,248 270,264 256,280 242,264" fill="#22d3ee"/>
+
+  <!-- Motion Jump Chevrons -->
+  <polyline points="222,102 256,74 290,102" fill="none" stroke="#5ec6e0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
