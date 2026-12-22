@@ -23,8 +23,8 @@
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@500;700;800&family=Noto+Sans+Thai:wght@500;700;800&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/Cyber-Jump-3D-Web/assets/index-CkJXcTzo.js"></script>
-    <link rel="stylesheet" crossorigin href="/Cyber-Jump-3D-Web/assets/index-CFc4Jlrs.css">
+    <script type="module" crossorigin src="/Cyber-Jump-3D-Web/assets/index-CoD9wYgq.js"></script>
+    <link rel="stylesheet" crossorigin href="/Cyber-Jump-3D-Web/assets/index-CEvLWDSb.css">
   </head>
   <body>
     <div id="app">
@@ -212,19 +212,20 @@
         </div>
 
         <div class="fs-bottom-bar">
-          <button id="lobby-shop-btn" class="secondary-btn fs-shop-btn" type="button" aria-label="Shop">
-            <svg class="cyber-icon icon-shop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
-              <path d="M4 9l1.6-4h12.8L20 9v10H4V9Z" />
-              <path d="M4 9h16" />
-              <path class="shop-core" d="M12 12l2 2-2 2-2-2 2-2Z" fill="currentColor" stroke="none" />
-              <path d="M9 5v4M15 5v4" opacity="0.65" />
-            </svg>
-            <span id="lobby-shop-lbl">SHOP</span>
-          </button>
           <button id="lobby-play-btn" class="primary-btn fs-play-btn" type="button">
             <span id="lobby-play-lbl" class="btn-ray-label">PLAY NOW</span>
           </button>
         </div>
+
+        <button id="lobby-shop-btn" class="secondary-btn corner-shop-btn" type="button" aria-label="Shop" title="Shop">
+          <svg class="cyber-icon icon-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+            <path d="M2.5 5H5.5L8 14.5H18L20.5 7.5H6.5" />
+            <path class="shop-core" d="M12.5 9.2L14.2 11L12.5 12.8L10.8 11L12.5 9.2Z" fill="currentColor" stroke="none" />
+            <circle cx="9.2" cy="18.2" r="1.5" />
+            <circle cx="16.8" cy="18.2" r="1.5" />
+          </svg>
+          <span id="lobby-shop-lbl" class="corner-shop-lbl">SHOP</span>
+        </button>
       </section>
 
       <!-- FULL SCREEN CYBER SHOP SCENE -->
@@ -410,9 +411,11 @@
       <!-- FULL SCREEN GAME OVER -->
       <section id="gameover-overlay" class="fullscreen-screen gameover-screen hidden" role="dialog" aria-modal="true" aria-label="Game Over">
         <div class="fs-gameover-inner">
-          <div id="gameover-reason" class="modal-tag">LINK LOST · VOID DROP</div>
-          <div id="gameover-newbest" class="newbest-tag hidden">★ NEW RECORD</div>
-          <div id="gameover-level-tag" class="diff-badge">LV 1 · 1.5s</div>
+          <div class="go-badges-row">
+            <div id="gameover-reason" class="modal-tag">LINK LOST · VOID DROP</div>
+            <div id="gameover-newbest" class="newbest-tag hidden">★ NEW RECORD</div>
+            <div id="gameover-level-tag" class="diff-badge">LV 1 · 1.5s</div>
+          </div>
           <h2 class="fs-gameover-title" id="gameover-title-lbl">SIGNAL LOST</h2>
           <p class="fs-gameover-sub" id="gameover-sub-lbl">Re-sync and push deeper into the grid.</p>
 

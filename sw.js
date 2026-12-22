@@ -1,12 +1,12 @@
 /* Cyber Jump Service Worker (base URL & precache manifest injected at build time) */
-const CACHE_VERSION = 'd1b9a0fa5f';
+const CACHE_VERSION = 'd1cb2f94e5';
 const BASE_URL = '/Cyber-Jump-3D-Web/';
 const STATIC_CACHE = `cyber-jump-static-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `cyber-jump-runtime-${CACHE_VERSION}`;
 const PRECACHE_ASSETS = [
   "/Cyber-Jump-3D-Web/",
-  "/Cyber-Jump-3D-Web/assets/index-CFc4Jlrs.css",
-  "/Cyber-Jump-3D-Web/assets/index-CkJXcTzo.js",
+  "/Cyber-Jump-3D-Web/assets/index-CEvLWDSb.css",
+  "/Cyber-Jump-3D-Web/assets/index-CoD9wYgq.js",
   "/Cyber-Jump-3D-Web/icons/apple-touch-icon.png",
   "/Cyber-Jump-3D-Web/icons/icon-192.png",
   "/Cyber-Jump-3D-Web/icons/icon-512.png",
